@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+td {
+  background-color: #3498db;
+  color: white;
+}
+
+form {
+  width: 300px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input, button {
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+button {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #27ae60;
+}
+p{
+  text-align: center;
+}
+ .class1{
+ display: flex;              /* Met label et input sur la même ligne */
+  align-items: center;        /* Centre verticalement */
+  margin-bottom: 15px;
+}
+.class1 label{
+  width: 180px;               /* Même largeur pour tous les labels */
+  text-align: left;           /* Texte collé à gauche */ 
+  }
+.class1 input{
+  flex: 1;                    /* L’input prend tout l’espace restant */
+  padding: 6px;
+}
